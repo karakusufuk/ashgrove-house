@@ -83,7 +83,7 @@ function mobileNav() {
   navg.appendChild(btn);
   const p = Object.assign(document.createElement('div'), { className: 'mnav', id: 'mnav', hidden: true });
   p.innerHTML = `<nav aria-label="Menu"><ul>${L.map(([k, t]) => `<li><a href="${base}${k}/"${pg === k ? ' aria-current="page"' : ''}>${t}</a></li>`).join('')}</ul>
-   <a class="btn btn-p" href="${base}rooms/">Book a room</a><p class="small">Seisiún weekends in a Georgian country house, Co. Kilkenny.</p></nav>`;
+   <a class="btn btn-p" href="${base}rooms/">Book a room</a><p class="small">Seisiún weekends in a Georgian country house, Dublin 0.</p></nav>`;
   hdr.after(p);
   const set = on => {
     if (on === !p.hidden) return;

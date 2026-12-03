@@ -131,7 +131,7 @@ export const days7 = () => [...Array(7)].map((_, i) => add(today, i + 1));
 export const THM = [['greek', 'Greek night', 'Bouzouki duo, long tables, meze', 'theme-greek'], ['latin', 'Latin night', 'Live salsa band, Latin house after', 'theme-latin'], ['90s', '90s–00s night', 'The hits you know, glow sticks', 'theme-90s'], ['bingo', 'Rave bingo', 'A host, prizes, lasers and a DJ', 'theme-bingo'], ['white', 'White party', 'All in white, sax at sunset', 'theme-white-party'], ['custom', 'Your own idea', 'Your brief, built with you', 'corporate-2a']];
 
 /* ---------- the house ---------- */
-export const HOUSE = { rooms: 16, guests: 38, ticketsPerNight: 22, name: 'Ashgrove House', address: 'Ashgrove Road, Co. Kilkenny', phone: '+353 56 000 0142', email: 'hello@ashgrovehouse.example' };
+export const HOUSE = { rooms: 16, guests: 38, ticketsPerNight: 22, name: 'Ashgrove House', address: 'Ashgrove Road, Dublin 0', phone: '11111111', email: 'hello@ashgrovehouse.example' };
 
 /* ---------- image sizes (width, height) for every still, so each <img> can carry width/height ---------- */
 export const DIM = {
